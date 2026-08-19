@@ -1,0 +1,51 @@
+{
+  "word_convention": "algebraic: tuple (g1,...,gL) represents G(g1)...G(gL)",
+  "maximum_length": 13,
+  "central_phase_real": 0.30901699437494723,
+  "central_phase_imag": 0.9510565162951534,
+  "central_scalar_residual": 3.040470972244059e-16,
+  "Q_13_sphere_size": 24576,
+  "Q_13_cumulative_size": 49146,
+  "free_length_13_exact_count": 2125764,
+  "free_through_13_cumulative_count": 3188645,
+  "length_13_layer_reduction_factor": 86.49755859375,
+  "through_13_cumulative_reduction_factor": 64.88106865258617,
+  "exact_quotient_bfs_elapsed_seconds": 0.7997565859986935,
+  "free_word_audit_elapsed_seconds": 1.2505743650035583,
+  "maximum_length_by_length_distance_discrepancy": 5.551115123125783e-16,
+  "comparison": [
+    {
+      "target": "H",
+      "exact quotient-BFS length": 13,
+      "exact quotient-BFS word": "sigma1 sigma2^-1 sigma1 sigma2^-1 sigma1 sigma2^-1 sigma2^-1 sigma2^-1 sigma1 sigma2^-1 sigma1 sigma2^-1 sigma1",
+      "exact quotient-BFS proxy distance": 0.00042501468374034346,
+      "exact quotient-BFS operator distance": 0.029155263117989688,
+      "free-search length": 13,
+      "free-search word": "sigma1 sigma2^-1 sigma1 sigma2^-1 sigma1 sigma2^-1 sigma2^-1 sigma2^-1 sigma1 sigma2^-1 sigma1 sigma2^-1 sigma1",
+      "free-search proxy distance": 0.00042501468374034346,
+      "absolute proxy discrepancy": 0.0
+    },
+    {
+      "target": "T",
+      "exact quotient-BFS length": 9,
+      "exact quotient-BFS word": "sigma2 sigma1^-1 sigma2 sigma1^-1 sigma1^-1 sigma1^-1 sigma2 sigma1^-1 sigma2",
+      "exact quotient-BFS proxy distance": 0.00280620483366234,
+      "exact quotient-BFS operator distance": 0.07491601742834515,
+      "free-search length": 9,
+      "free-search word": "sigma2 sigma1^-1 sigma2 sigma1^-1 sigma1^-1 sigma1^-1 sigma2 sigma1^-1 sigma2",
+      "free-search proxy distance": 0.002806204833662229,
+      "absolute proxy discrepancy": 1.1102230246251565e-16
+    },
+    {
+      "target": "X",
+      "exact quotient-BFS length": 9,
+      "exact quotient-BFS word": "sigma1 sigma1 sigma1 sigma2 sigma1^-1 sigma2 sigma1^-1 sigma2 sigma2",
+      "exact quotient-BFS proxy distance": 0.006358099119733618,
+      "exact quotient-BFS operator distance": 0.11276612186054093,
+      "free-search length": 9,
+      "free-search word": "sigma1^-1 sigma2^-1 sigma1 sigma2^-1 sigma1 sigma2^-1 sigma2^-1 sigma1 sigma1",
+      "free-search proxy distance": 0.006358099119733285,
+      "absolute proxy discrepancy": 3.3306690738754696e-16
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+q,L(q),c^-1 q representative,corrected length,|abelianization exponent|,matrix residual
+1,0,sigma1^-1 sigma2^-1 sigma1^-1 sigma1^-1 sigma2^-1 sigma1^-1,6,6,2.7657363490331165e-16
+y,2,sigma2^-1 sigma1^-1 sigma2^-1 sigma1^-1,4,4,4.910462595695867e-16
+x,3,sigma1^-1 sigma2^-1 sigma1^-1,3,3,3.3306690738754696e-16
+y^2,4,sigma2^-1 sigma1^-1,2,2,4.998170096153471e-16
+xy,5,sigma1^-1,1,1,5.978733960281817e-16
+yx,5,sigma2^-1,1,1,4.0991341810289717e-16
+xy^2,7,sigma2,1,1,5.772118665212827e-16
+y^2x,7,sigma1,1,1,7.411883635977188e-16

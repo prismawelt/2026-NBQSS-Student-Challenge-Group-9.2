@@ -1,0 +1,4 @@
+target,heuristic family expression,heuristic length,heuristic word,heuristic proxy distance,heuristic operator distance,exact length,exact word,exact proxy distance,exact operator distance,heuristic/exact proxy ratio
+H,(x^2)^0 * x,3,sigma1 sigma2 sigma1,0.007091005299757924,0.11908824710908926,13,sigma1 sigma2^-1 sigma1 sigma2^-1 sigma1 sigma2^-1 sigma2^-1 sigma2^-1 sigma1 sigma2^-1 sigma1 sigma2^-1 sigma1,0.00042501468374034346,0.029155263117989688,16.684141915647487
+T,(x^2)^0 * 1,0,identity,0.07612046748871326,0.3901806440322565,9,sigma2 sigma1^-1 sigma2 sigma1^-1 sigma1^-1 sigma1^-1 sigma2 sigma1^-1 sigma2,0.002806204833662229,0.07491601742834515,27.125770213064765
+X,(x^2)^-1 * yx,1,sigma2^-1,0.21384862224257695,0.653985660764174,9,sigma1^-1 sigma2^-1 sigma1 sigma2^-1 sigma1 sigma2^-1 sigma2^-1 sigma1 sigma1,0.006358099119733285,0.11276612186054086,33.634049771081216

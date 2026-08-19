@@ -1,0 +1,8 @@
+{
+  "base_database_size": 13121,
+  "compiled_cnot_length": 3421,
+  "published_entangler_distance_to_cnot_local_class": 4.294090277246672e-11,
+  "compiled_cnot_conditional_proxy_distance": 7.848808388100093e-05,
+  "compiled_cnot_conditional_frobenius_distance": 0.025058026080402383,
+  "compiled_cnot_worst_case_leakage_probability": 0.022513333890858155
+}

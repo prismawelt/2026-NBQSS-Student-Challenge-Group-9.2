@@ -1,0 +1,9 @@
+tail,written tail length,shortest projective length,shortest projective representative
+1,0,0,identity
+y,2,2,sigma1 sigma2
+x,3,3,sigma1 sigma2 sigma1
+y^2,4,2,sigma2^-1 sigma1^-1
+xy,5,1,sigma1^-1
+yx,5,1,sigma2^-1
+xy^2,7,1,sigma2
+y^2x,7,1,sigma1

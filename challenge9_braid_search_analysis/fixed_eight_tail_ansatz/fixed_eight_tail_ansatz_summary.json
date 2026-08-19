@@ -1,0 +1,61 @@
+{
+  "word_convention": "algebraic: tuple (g1,...,gL) represents G(g1)...G(gL)",
+  "corrected_m_minus_one_lengths": [
+    6,
+    4,
+    3,
+    2,
+    1,
+    1,
+    1,
+    1
+  ],
+  "central_phase_real": 0.30901699437494723,
+  "central_phase_imag": 0.9510565162951534,
+  "central_scalar_residual": 3.040470972244059e-16,
+  "raw_family_candidates_through_length_13": 25,
+  "projectively_distinct_family_matrices": 8,
+  "exact_candidates_through_length_13": 3188645,
+  "exact_search_elapsed_seconds": 1.3344180170024629,
+  "comparison": [
+    {
+      "target": "H",
+      "heuristic family expression": "(x^2)^0 * x",
+      "heuristic length": 3,
+      "heuristic word": "sigma1 sigma2 sigma1",
+      "heuristic proxy distance": 0.007091005299757924,
+      "heuristic operator distance": 0.11908824710908926,
+      "exact length": 13,
+      "exact word": "sigma1 sigma2^-1 sigma1 sigma2^-1 sigma1 sigma2^-1 sigma2^-1 sigma2^-1 sigma1 sigma2^-1 sigma1 sigma2^-1 sigma1",
+      "exact proxy distance": 0.00042501468374034346,
+      "exact operator distance": 0.029155263117989688,
+      "heuristic/exact proxy ratio": 16.684141915647487
+    },
+    {
+      "target": "T",
+      "heuristic family expression": "(x^2)^0 * 1",
+      "heuristic length": 0,
+      "heuristic word": "identity",
+      "heuristic proxy distance": 0.07612046748871326,
+      "heuristic operator distance": 0.3901806440322565,
+      "exact length": 9,
+      "exact word": "sigma2 sigma1^-1 sigma2 sigma1^-1 sigma1^-1 sigma1^-1 sigma2 sigma1^-1 sigma2",
+      "exact proxy distance": 0.002806204833662229,
+      "exact operator distance": 0.07491601742834515,
+      "heuristic/exact proxy ratio": 27.125770213064765
+    },
+    {
+      "target": "X",
+      "heuristic family expression": "(x^2)^-1 * yx",
+      "heuristic length": 1,
+      "heuristic word": "sigma2^-1",
+      "heuristic proxy distance": 0.21384862224257695,
+      "heuristic operator distance": 0.653985660764174,
+      "exact length": 9,
+      "exact word": "sigma1^-1 sigma2^-1 sigma1 sigma2^-1 sigma1 sigma2^-1 sigma2^-1 sigma1 sigma1",
+      "exact proxy distance": 0.006358099119733285,
+      "exact operator distance": 0.11276612186054086,
+      "heuristic/exact proxy ratio": 33.634049771081216
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "required": {
+    "rows_checked": 28,
+    "reduced_words_exhaustively_searched": 3188645,
+    "maximum_metric_discrepancy": 9.80118763926896e-17
+  },
+  "advanced": {
+    "sk_rows_checked": 15,
+    "sk_symbols_checked": 15646,
+    "compiled_cnot_symbols_checked": 3421,
+    "deutsch_jozsa_symbols_checked": 19318,
+    "full_cnot_unitarity_residual": 5.021379931338103e-13,
+    "maximum_sk_metric_discrepancy": 8.933825901280557e-17,
+    "maximum_summary_discrepancy": 0.0,
+    "maximum_deutsch_jozsa_probability_discrepancy": 1.1102230246251565e-16
+  },
+  "status": "all checks passed"
+}

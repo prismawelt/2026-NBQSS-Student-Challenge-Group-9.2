@@ -1,0 +1,43 @@
+target,maximum length,words at exact length,exact proxy distance,exact word,cumulative proxy distance,cumulative word,cumulative word length
+H,0,1,1.0,identity,1.0,identity,0
+T,0,1,0.07612046748871326,identity,0.07612046748871326,identity,0
+X,0,1,1.0,identity,1.0,identity,0
+H,1,4,0.42793859718231575,sigma1,0.42793859718231575,sigma1,1
+T,1,4,0.1473598356459077,sigma1^-1,0.07612046748871326,identity,0
+X,1,4,0.21384862224257672,sigma2,0.21384862224257672,sigma2,1
+H,2,12,0.32750148803604273,sigma1 sigma1,0.32750148803604273,sigma1 sigma1,2
+T,2,12,0.35055195166981623,sigma1 sigma1,0.07612046748871326,identity,0
+X,2,12,0.07582362816955546,sigma2 sigma2,0.07582362816955546,sigma2 sigma2,2
+H,3,36,0.007091005299757813,sigma1 sigma2 sigma1,0.007091005299757813,sigma1 sigma2 sigma1,3
+T,3,36,0.003082666266872036,sigma1 sigma1 sigma1,0.003082666266872036,sigma1 sigma1 sigma1,3
+X,3,36,0.21384862224257672,sigma1 sigma2 sigma1,0.07582362816955546,sigma2 sigma2,2
+H,4,108,0.021737814724720805,sigma2 sigma1^-1 sigma1^-1 sigma2,0.007091005299757813,sigma1 sigma2 sigma1,3
+T,4,108,0.027630079602323554,sigma1^-1 sigma1^-1 sigma1^-1 sigma1^-1,0.003082666266872036,sigma1 sigma1 sigma1,3
+X,4,108,0.07582362816955546,sigma1 sigma2 sigma2 sigma1,0.07582362816955546,sigma2 sigma2,2
+H,5,324,0.007091005299758035,sigma2^-1 sigma1 sigma2 sigma1 sigma1,0.007091005299757813,sigma1 sigma2 sigma1,3
+T,5,324,0.003082666266872147,sigma2^-1 sigma1^-1 sigma1^-1 sigma2^-1 sigma1,0.003082666266872036,sigma1 sigma1 sigma1,3
+X,5,324,0.028263456486708805,sigma2 sigma1^-1 sigma1^-1 sigma1^-1 sigma2,0.028263456486708805,sigma2 sigma1^-1 sigma1^-1 sigma1^-1 sigma2,5
+H,6,972,0.021737814724720916,sigma2^-1 sigma1 sigma2^-1 sigma1^-1 sigma2 sigma1,0.007091005299757813,sigma1 sigma2 sigma1,3
+T,6,972,0.027630079602323332,sigma1 sigma1 sigma1 sigma1 sigma1 sigma1,0.003082666266872036,sigma1 sigma1 sigma1,3
+X,6,972,0.03415716243828326,sigma2 sigma2 sigma1^-1 sigma2 sigma1^-1 sigma2,0.028263456486708805,sigma2 sigma1^-1 sigma1^-1 sigma1^-1 sigma2,5
+H,7,2916,0.007091005299757813,sigma1^-1 sigma2^-1 sigma1 sigma2 sigma1 sigma1 sigma2,0.007091005299757813,sigma1 sigma2 sigma1,3
+T,7,2916,0.003082666266871925,sigma1^-1 sigma1^-1 sigma1^-1 sigma1^-1 sigma1^-1 sigma1^-1 sigma1^-1,0.003082666266872036,sigma1 sigma1 sigma1,3
+X,7,2916,0.028263456486708693,sigma1 sigma2 sigma1^-1 sigma1^-1 sigma1^-1 sigma2 sigma1,0.028263456486708805,sigma2 sigma1^-1 sigma1^-1 sigma1^-1 sigma2,5
+H,8,8748,0.021737814724720583,sigma2^-1 sigma1 sigma1 sigma1 sigma2 sigma1 sigma2 sigma1,0.007091005299757813,sigma1 sigma2 sigma1,3
+T,8,8748,0.027630079602323332,sigma2^-1 sigma1^-1 sigma1^-1 sigma2^-1 sigma1 sigma1 sigma1 sigma1,0.003082666266872036,sigma1 sigma1 sigma1,3
+X,8,8748,0.008405870425274298,sigma2 sigma2 sigma2 sigma2 sigma1^-1 sigma1^-1 sigma1^-1 sigma2,0.008405870425274298,sigma2 sigma2 sigma2 sigma2 sigma1^-1 sigma1^-1 sigma1^-1 sigma2,8
+H,9,26244,0.007091005299757813,sigma1^-1 sigma2^-1 sigma1^-1 sigma2 sigma1 sigma1 sigma2 sigma1 sigma1,0.007091005299757813,sigma1 sigma2 sigma1,3
+T,9,26244,0.002806204833662229,sigma2 sigma1^-1 sigma2 sigma1^-1 sigma1^-1 sigma1^-1 sigma2 sigma1^-1 sigma2,0.002806204833662229,sigma2 sigma1^-1 sigma2 sigma1^-1 sigma1^-1 sigma1^-1 sigma2 sigma1^-1 sigma2,9
+X,9,26244,0.006358099119733285,sigma1^-1 sigma2^-1 sigma1 sigma2^-1 sigma1 sigma2^-1 sigma2^-1 sigma1 sigma1,0.006358099119733285,sigma1^-1 sigma2^-1 sigma1 sigma2^-1 sigma1 sigma2^-1 sigma2^-1 sigma1 sigma1,9
+H,10,78732,0.021737814724720694,sigma1 sigma2 sigma2 sigma1^-1 sigma2^-1 sigma1 sigma1 sigma2 sigma1 sigma1,0.007091005299757813,sigma1 sigma2 sigma1,3
+T,10,78732,0.005586884810937165,sigma1^-1 sigma2^-1 sigma1 sigma2^-1 sigma1 sigma1 sigma1 sigma2^-1 sigma1 sigma2^-1,0.002806204833662229,sigma2 sigma1^-1 sigma2 sigma1^-1 sigma1^-1 sigma1^-1 sigma2 sigma1^-1 sigma2,9
+X,10,78732,0.008405870425273854,sigma1^-1 sigma2^-1 sigma1 sigma1 sigma1 sigma1 sigma2 sigma1^-1 sigma1^-1 sigma2,0.006358099119733285,sigma1^-1 sigma2^-1 sigma1 sigma2^-1 sigma1 sigma2^-1 sigma2^-1 sigma1 sigma1,9
+H,11,236196,0.0037374072510960588,sigma2^-1 sigma2^-1 sigma1 sigma2^-1 sigma2^-1 sigma1 sigma1 sigma2^-1 sigma1 sigma2^-1 sigma1^-1,0.0037374072510960588,sigma2^-1 sigma2^-1 sigma1 sigma2^-1 sigma2^-1 sigma1 sigma1 sigma2^-1 sigma1 sigma2^-1 sigma1^-1,11
+T,11,236196,0.002806204833662229,sigma1^-1 sigma2 sigma1^-1 sigma2 sigma1^-1 sigma1^-1 sigma1^-1 sigma2 sigma1^-1 sigma2 sigma1,0.002806204833662229,sigma2 sigma1^-1 sigma2 sigma1^-1 sigma1^-1 sigma1^-1 sigma2 sigma1^-1 sigma2,9
+X,11,236196,0.006358099119733063,sigma1^-1 sigma2^-1 sigma1 sigma2^-1 sigma2^-1 sigma1^-1 sigma1^-1 sigma2 sigma1 sigma1 sigma1,0.006358099119733285,sigma1^-1 sigma2^-1 sigma1 sigma2^-1 sigma1 sigma2^-1 sigma2^-1 sigma1 sigma1,9
+H,12,708588,0.0021815386351060617,sigma1^-1 sigma2 sigma2 sigma1^-1 sigma1^-1 sigma2 sigma1^-1 sigma1^-1 sigma1^-1 sigma2 sigma2 sigma1,0.0021815386351060617,sigma1^-1 sigma2 sigma2 sigma1^-1 sigma1^-1 sigma2 sigma1^-1 sigma1^-1 sigma1^-1 sigma2 sigma2 sigma1,12
+T,12,708588,0.005586884810937054,sigma2 sigma1 sigma1 sigma1 sigma2^-1 sigma1 sigma1 sigma1 sigma2^-1 sigma1 sigma2^-1 sigma1,0.002806204833662229,sigma2 sigma1^-1 sigma2 sigma1^-1 sigma1^-1 sigma1^-1 sigma2 sigma1^-1 sigma2,9
+X,12,708588,0.008405870425273854,sigma2^-1 sigma1^-1 sigma1^-1 sigma1^-1 sigma1^-1 sigma2 sigma1 sigma1 sigma1 sigma1 sigma2^-1 sigma1,0.006358099119733285,sigma1^-1 sigma2^-1 sigma1 sigma2^-1 sigma1 sigma2^-1 sigma2^-1 sigma1 sigma1,9
+H,13,2125764,0.00042501468374034346,sigma1 sigma2^-1 sigma1 sigma2^-1 sigma1 sigma2^-1 sigma2^-1 sigma2^-1 sigma1 sigma2^-1 sigma1 sigma2^-1 sigma1,0.00042501468374034346,sigma1 sigma2^-1 sigma1 sigma2^-1 sigma1 sigma2^-1 sigma2^-1 sigma2^-1 sigma1 sigma2^-1 sigma1 sigma2^-1 sigma1,13
+T,13,2125764,0.002806204833662007,sigma2 sigma1^-1 sigma2 sigma1^-1 sigma1^-1 sigma2 sigma1 sigma1 sigma2^-1 sigma1 sigma1 sigma2 sigma1,0.002806204833662229,sigma2 sigma1^-1 sigma2 sigma1^-1 sigma1^-1 sigma1^-1 sigma2 sigma1^-1 sigma2,9
+X,13,2125764,0.006358099119733063,sigma1^-1 sigma2 sigma1^-1 sigma2 sigma1^-1 sigma1^-1 sigma2^-1 sigma2^-1 sigma1 sigma1 sigma1 sigma1 sigma1,0.006358099119733285,sigma1^-1 sigma2^-1 sigma1 sigma2^-1 sigma1 sigma2^-1 sigma2^-1 sigma1 sigma1,9

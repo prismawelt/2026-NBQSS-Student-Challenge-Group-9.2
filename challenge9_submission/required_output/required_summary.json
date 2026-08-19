@@ -1,0 +1,157 @@
+{
+  "word_convention": "chronological; first symbol acts first",
+  "distance": "1 - abs(Tr(U^dagger W))/2",
+  "maximum_length": 13,
+  "total_words_evaluated": 3188645,
+  "elapsed_seconds": 41.431764697999824,
+  "sanity_residuals": {
+    "F_unitarity": 1.5700924586837752e-16,
+    "F_squared_identity": 1.5700924586837752e-16,
+    "sigma1_unitarity": 0.0,
+    "sigma2_unitarity": 4.791355229691893e-16,
+    "braid_relation": 2.5438405243138006e-16,
+    "word_inverse_sigma1": 0.0,
+    "word_inverse_sigma2": 4.791355229691893e-16,
+    "word_braid_relation": 2.3551386880256624e-16
+  },
+  "scaling_fits": {
+    "H": {
+      "log10_error_slope_per_braid": -0.1649047611694246,
+      "log10_error_intercept": -0.884744019256341,
+      "r_squared": 0.6497666633033639
+    },
+    "T": {
+      "log10_error_slope_per_braid": -0.08865091834076615,
+      "log10_error_intercept": -1.6919698181047838,
+      "r_squared": 0.42388056198694357
+    }
+  },
+  "targets": {
+    "H": {
+      "best_word": [
+        1,
+        -2,
+        1,
+        -2,
+        1,
+        -2,
+        -2,
+        -2,
+        1,
+        -2,
+        1,
+        -2,
+        1
+      ],
+      "best_word_formatted": "sigma1 sigma2^-1 sigma1 sigma2^-1 sigma1 sigma2^-1 sigma2^-1 sigma2^-1 sigma1 sigma2^-1 sigma1 sigma2^-1 sigma1",
+      "best_word_length": 13,
+      "proxy_distance": 0.00042501468374034346,
+      "operator_distance": 0.029155263117989615,
+      "target_matrix_real_imag": [
+        [
+          [
+            0.7071067811865475,
+            0.0
+          ],
+          [
+            0.7071067811865475,
+            0.0
+          ]
+        ],
+        [
+          [
+            0.7071067811865475,
+            0.0
+          ],
+          [
+            -0.7071067811865475,
+            0.0
+          ]
+        ]
+      ],
+      "compiled_matrix_real_imag": [
+        [
+          [
+            -0.2360679774997897,
+            0.6860537006152396
+          ],
+          [
+            -0.21266167653287524,
+            0.654505340853319
+          ]
+        ],
+        [
+          [
+            -0.21266167653287546,
+            0.6545053408533191
+          ],
+          [
+            0.2122692418772604,
+            -0.6937863785644389
+          ]
+        ]
+      ]
+    },
+    "T": {
+      "best_word": [
+        2,
+        -1,
+        2,
+        -1,
+        -1,
+        -1,
+        2,
+        -1,
+        2
+      ],
+      "best_word_formatted": "sigma2 sigma1^-1 sigma2 sigma1^-1 sigma1^-1 sigma1^-1 sigma2 sigma1^-1 sigma2",
+      "best_word_length": 9,
+      "proxy_distance": 0.00280620483366234,
+      "operator_distance": 0.074916017428345,
+      "target_matrix_real_imag": [
+        [
+          [
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.7071067811865476,
+            0.7071067811865475
+          ]
+        ]
+      ],
+      "compiled_matrix_real_imag": [
+        [
+          [
+            -0.9893568818738958,
+            0.13875727571288815
+          ],
+          [
+            0.013538255388503811,
+            -0.04166646573127242
+          ]
+        ],
+        [
+          [
+            0.013538255388503978,
+            -0.04166646573127247
+          ],
+          [
+            -0.7188470506254725,
+            -0.6937863785644388
+          ]
+        ]
+      ]
+    }
+  }
+}
